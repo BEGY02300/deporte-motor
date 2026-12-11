@@ -429,3 +429,7 @@ body.idle .frame { cursor: none; }
   .slide, .slide.is-active { transition: none; }
   .track i, .controls, .hud, .track, .dots button::after { transition: none; }
 }
+
+/* Refonte 2026 : focus clavier visible sur les commandes. */
+:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; }
+::selection { background: var(--signal); color: var(--signal-ink); }

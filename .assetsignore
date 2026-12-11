@@ -1,0 +1,9 @@
+.github/
+.gitignore
+.assetsignore
+wrangler.toml
+README.md
+CREDITS.txt
+IMAGES.txt
+ETAT.md
+MEMOIRE.md
